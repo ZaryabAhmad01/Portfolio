@@ -209,6 +209,19 @@
             color: var(--primary);
         }
 
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+            box-shadow: 0 10px 20px rgba(108, 99, 255, 0.3);
+        }
+
         /* Sections */
         section {
             padding: 100px 0;
@@ -235,6 +248,13 @@
             background: linear-gradient(to right, var(--primary), var(--accent));
             margin: 15px auto;
             border-radius: 10px;
+        }
+
+        .section-title p.section-subtitle {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
         }
 
         /* About Section */
@@ -488,6 +508,17 @@
             font-size: 1rem;
         }
 
+        .project-highlight {
+            display: inline-block;
+            background-color: rgba(108, 99, 255, 0.1);
+            color: var(--secondary);
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+        }
+
         .project-links {
             display: flex;
             gap: 1rem;
@@ -506,6 +537,17 @@
         .project-link:hover {
             color: var(--accent);
             transform: translateX(5px);
+        }
+
+        .view-all-projects {
+            text-align: center;
+            margin-top: 3.5rem;
+        }
+
+        .view-all-projects p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
         }
 
         /* Contact Section */
@@ -723,7 +765,7 @@
                     <img src="https://github.com/ZaryabAhmad01.png" alt="Zaryab Ahmad" class="profile-img">
                 </div>
                 <h1>Zaryab Ahmad</h1>
-                <p>BSIT Student | AI & Machine Learning Enthusiast | Robotics</p>
+                <p>BSIT Graduate | AI & Machine Learning Engineer | NLP & Computer Vision</p>
                 <div class="btn-container">
                     <a href="#projects" class="btn">View My Work</a>
                     <a href="#contact" class="btn btn-secondary">Get In Touch</a>
@@ -741,9 +783,10 @@
             <div class="about-content">
                 <div class="about-text">
                     <h3>Hello! I'm Zaryab Ahmad</h3>
-                    <p>I'm a passionate BSIT student at Emerson University Multan with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, and Robotics. I enjoy solving complex problems and building intelligent systems that can make a difference.</p>
-                    <p>My journey in technology began with curiosity about how machines can learn and adapt. Since then, I've been exploring various domains of AI and developing projects that showcase practical applications of these technologies.</p>
-                    <p>When I'm not coding, I enjoy reading about the latest advancements in AI, participating in tech communities, and working on personal projects that challenge my skills.</p>
+                    <p>I'm a recent BSIT graduate (CGPA: 3.58/4.00) from Emerson University Multan with hands-on experience in Machine Learning, Deep Learning, NLP, and Computer Vision. I completed a 6-week AI/ML Engineering internship with an exceptional performance rating and hold a NAVTTC certification in AI (Machine Learning & Deep Learning).</p>
+                    <p>I've built 8+ practical AI projects, including a brain tumor classifier achieving 89% accuracy and 99.5% no-tumor recall, a fine-tuned BERT sentiment model, and several full-stack ML applications deployed with FastAPI and Streamlit. I'm proficient in Python, TensorFlow, Scikit-learn, and Hugging Face.</p>
+                    <p>I'm still learning every day — going deeper into how ML models are trained and evaluated, and how deep learning models are trained efficiently on real datasets. Right now I'm continuing my studies into Generative AI, AI agents, and AI automation workflows, because that's where I want to grow next.</p>
+                    <p>I'm genuinely passionate about AI, and after finishing my BSIT I want to gain hands-on industry experience before going on to master Artificial Intelligence, Machine Learning, or Data Science at a deeper level.</p>
                     
                     <div class="info-grid">
                         <div class="info-item">
@@ -770,7 +813,7 @@
                             </div>
                             <div class="info-text">
                                 <h4>Phone</h4>
-                                <p>+92 3087524429</p>
+                                <p>+92 309 8479656</p>
                             </div>
                         </div>
                         <div class="info-item">
@@ -812,7 +855,6 @@
                     </div>
                     <h3>LinkedIn</h3>
                     <p>Connect with me professionally and view my career journey</p>
-                    <!-- UPDATED WITH YOUR CORRECT LINKEDIN URL -->
                     <a href="https://www.linkedin.com/in/zaryab-ahmad-56740b295" class="social-profile-btn linkedin" target="_blank">
                         <i class="fab fa-linkedin"></i> Connect on LinkedIn
                     </a>
@@ -845,59 +887,74 @@
                         <div class="skill">Python</div>
                         <div class="skill">NumPy</div>
                         <div class="skill">Pandas</div>
-                        <div class="skill">Data Analysis</div>
-                        <div class="skill">Exploratory Data Analysis (EDA)</div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h4><i class="fas fa-chart-bar"></i> Data Visualization</h4>
-                    <div class="skills">
+                        <div class="skill">SQL</div>
                         <div class="skill">Matplotlib</div>
                         <div class="skill">Seaborn</div>
-                        <div class="skill">Data Visualization</div>
+                        <div class="skill">Jupyter</div>
                     </div>
                 </div>
-                
+
                 <div class="skill-category">
                     <h4><i class="fas fa-brain"></i> Machine Learning</h4>
                     <div class="skills">
-                        <div class="skill">Machine Learning</div>
                         <div class="skill">Scikit-learn</div>
-                        <div class="skill">Model Training & Evaluation</div>
+                        <div class="skill">XGBoost</div>
+                        <div class="skill">LightGBM</div>
+                        <div class="skill">CatBoost</div>
+                        <div class="skill">Ensemble Learning</div>
+                        <div class="skill">Hyperparameter Tuning</div>
                         <div class="skill">Feature Engineering</div>
                     </div>
                 </div>
-                
+
                 <div class="skill-category">
-                    <h4><i class="fas fa-network-wired"></i> Deep Learning & NLP</h4>
+                    <h4><i class="fas fa-network-wired"></i> Deep Learning</h4>
                     <div class="skills">
-                        <div class="skill">Deep Learning</div>
                         <div class="skill">TensorFlow</div>
-                        <div class="skill">Natural Language Processing (NLP)</div>
-                        <div class="skill">Text Classification</div>
+                        <div class="skill">Keras</div>
+                        <div class="skill">CNN</div>
+                        <div class="skill">RNN / LSTM</div>
+                        <div class="skill">Transfer Learning</div>
+                        <div class="skill">ResNet</div>
+                        <div class="skill">Vision Transformers</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h4><i class="fas fa-comments"></i> NLP & Transformers</h4>
+                    <div class="skills">
+                        <div class="skill">Hugging Face</div>
+                        <div class="skill">BERT</div>
+                        <div class="skill">DistilBERT</div>
+                        <div class="skill">T5</div>
+                        <div class="skill">Attention Mechanism</div>
+                        <div class="skill">Fine-tuning</div>
                         <div class="skill">Sentiment Analysis</div>
                     </div>
                 </div>
-                
+
                 <div class="skill-category">
                     <h4><i class="fas fa-rocket"></i> Deployment & Tools</h4>
                     <div class="skills">
-                        <div class="skill">Model Deployment</div>
                         <div class="skill">FastAPI</div>
                         <div class="skill">Streamlit</div>
+                        <div class="skill">Docker</div>
                         <div class="skill">Git & GitHub</div>
-                        <div class="skill">Jupyter Notebook</div>
+                        <div class="skill">Optuna</div>
+                        <div class="skill">SHAP</div>
+                        <div class="skill">GridSearchCV</div>
                     </div>
                 </div>
-                
+
                 <div class="skill-category">
                     <h4><i class="fas fa-robot"></i> Other Interests</h4>
                     <div class="skills">
-                        <div class="skill">Robotics</div>
+                        <div class="skill">Generative AI</div>
+                        <div class="skill">Large Language Models</div>
+                        <div class="skill">MLOps</div>
                         <div class="skill">Computer Vision</div>
-                        <div class="skill">Web Development</div>
-                        <div class="skill">Problem Solving</div>
+                        <div class="skill">Model Explainability</div>
+                        <div class="skill">Robotics</div>
                     </div>
                 </div>
             </div>
@@ -909,44 +966,48 @@
         <div class="container">
             <div class="section-title">
                 <h2>My Projects</h2>
+                <p class="section-subtitle">A few of my favorite builds — from computer vision to NLP to full-stack ML apps.</p>
             </div>
             <div class="projects-grid">
                 <!-- Project 1 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Student Placement Predictor" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1758691463110-697a814b2033?auto=format&fit=crop&w=500&q=80" alt="NeuroScan Brain Tumor Detection" class="project-img">
                     <div class="project-content">
-                        <h3>Student Placement Predictor</h3>
-                        <p>A full-stack machine learning application that predicts student placement chances based on academic performance and skills.</p>
+                        <span class="project-highlight">89% Accuracy</span>
+                        <h3>NeuroScan – Brain Tumor Detection</h3>
+                        <p>A 4-block CNN (5.1M parameters) trained on 5,600+ MRI images to classify Glioma, Meningioma, Pituitary tumors, and no-tumor cases with 99.5% no-tumor recall.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Student-Placement-Predictor-FullStack-ML" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/Neuroscan-Brain-Tumor-CNN" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Project 2 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Emotion Detection NLP" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=500&q=80" alt="Fake Product Review Detection" class="project-img">
                     <div class="project-content">
-                        <h3>Emotion Detection from Text</h3>
-                        <p>An NLP project that detects emotions from text using machine learning algorithms and natural language processing techniques.</p>
+                        <span class="project-highlight">Final Year Project</span>
+                        <h3>Fake Product Review Detection</h3>
+                        <p>An end-to-end NLP system that detects fraudulent e-commerce reviews, with a full-stack web app for real-time fraud detection.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Emotion-Detection-From-Text-NLP" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/fake-review-detector" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Project 3 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Dog Cat Classification" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?auto=format&fit=crop&w=500&q=80" alt="BERT Sentiment Analysis" class="project-img">
                     <div class="project-content">
-                        <h3>Dog vs Cat Classification</h3>
-                        <p>A CNN-based image classification model that distinguishes between dogs and cats with high accuracy.</p>
+                        <span class="project-highlight">Fine-Tuned BERT</span>
+                        <h3>BERT Sentiment Analysis</h3>
+                        <p>Fine-tuned a pre-trained BERT model with Hugging Face on tokenized IMDB movie reviews for sentiment classification.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Dog-Cat-Classification-CNN" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/BERT-FineTuned-IMDB-Sentiment-Classifier" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
@@ -955,12 +1016,13 @@
 
                 <!-- Project 4 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Bank Customer Churn Prediction" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=500&q=80" alt="Credit Card Fraud Detection" class="project-img">
                     <div class="project-content">
-                        <h3>Bank Customer Churn Prediction</h3>
-                        <p>Using Artificial Neural Networks to predict bank customer churn and help retention strategies.</p>
+                        <span class="project-highlight">XGBoost + SMOTE</span>
+                        <h3>Credit Card Fraud Detection</h3>
+                        <p>An ML pipeline to catch fraudulent transactions using XGBoost and SMOTE for imbalanced data, tuned with Optuna.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Bank-Customer-Churn-Prediction-ANN" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/Credit-Card-Fraud-Detection-using-XGBoost-with-Imbalanced-Data" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
@@ -969,12 +1031,13 @@
 
                 <!-- Project 5 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Mall Customer Segmentation" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?auto=format&fit=crop&w=500&q=80" alt="LUMEN Movie Recommendation System" class="project-img">
                     <div class="project-content">
-                        <h3>Mall Customer Segmentation</h3>
-                        <p>K-Means clustering to segment mall customers based on spending behavior and demographics.</p>
+                        <span class="project-highlight">FastAPI + TMDB API</span>
+                        <h3>LUMEN – Movie Recommendation System</h3>
+                        <p>A content-based recommendation engine using TF-IDF and cosine similarity, with a FastAPI backend and live TMDB integration.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Mall-Customer-Segmentation-KMeans-" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/LUMEN-Movie-Recommendation-System-" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
@@ -983,12 +1046,13 @@
 
                 <!-- Project 6 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Car Price Prediction" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=500&q=80" alt="Mental Health Score Predictor" class="project-img">
                     <div class="project-content">
-                        <h3>Car Price Prediction</h3>
-                        <p>Machine learning model to predict car prices based on features like brand, year, mileage, and more.</p>
+                        <span class="project-highlight">88% Accuracy</span>
+                        <h3>Mental Health Score Predictor</h3>
+                        <p>An end-to-end app predicting mental health scores from lifestyle features, deployed as a REST API with a custom responsive frontend.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/car-price-prediction-ml" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/Mental-Health-Score-Predictor-Full-ML-Project-" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
@@ -997,12 +1061,13 @@
 
                 <!-- Project 7 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1586769852836-bc069f19e1b6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Jarvis Voice Assistant" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1586769852836-bc069f19e1b6?auto=format&fit=crop&w=500&q=80" alt="Vision Transformer Image Classifier" class="project-img">
                     <div class="project-content">
-                        <h3>Jarvis Voice Assistant</h3>
-                        <p>Python-based voice assistant inspired by Iron Man's Jarvis with voice recognition capabilities.</p>
+                        <span class="project-highlight">Attention Mechanism</span>
+                        <h3>Vision Transformer (ViT) Classifier</h3>
+                        <p>A Vision Transformer architecture built for multi-class image classification, exploring attention-based approaches to computer vision.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Jarvis-Voice-Assistant" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
@@ -1011,12 +1076,13 @@
 
                 <!-- Project 8 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Netflix Data Analysis" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=500&q=80" alt="NYC Airbnb Room Type Classifier" class="project-img">
                     <div class="project-content">
-                        <h3>Netflix Data Analysis</h3>
-                        <p>Comprehensive analysis and visualization of Netflix movies vs TV shows dataset.</p>
+                        <span class="project-highlight">Full-Stack ML</span>
+                        <h3>NYC Airbnb Room Type Classifier</h3>
+                        <p>A full-stack machine learning app that predicts an Airbnb listing's room type (private, shared, or entire home) from NYC listing data.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/Netflix-Data-Analysis-Visualization-Movies-vs-TV-Shows-" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/Full-Stack-NYC-Airbnb-Room-Type-Classifier" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
@@ -1025,17 +1091,40 @@
 
                 <!-- Project 9 -->
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Python Course" class="project-img">
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=500&q=80" alt="Heart Disease Prediction" class="project-img">
                     <div class="project-content">
-                        <h3>Complete Python Course</h3>
-                        <p>Comprehensive Python programming course covering basics to advanced concepts.</p>
+                        <span class="project-highlight">Classification Model</span>
+                        <h3>Heart Disease Prediction</h3>
+                        <p>A machine learning model that predicts a patient's risk of heart disease from clinical and lifestyle data.</p>
                         <div class="project-links">
-                            <a href="https://github.com/ZaryabAhmad01/python" class="project-link" target="_blank">
+                            <a href="https://github.com/ZaryabAhmad01/-Task-3-Heart-Disease-Prediction-" class="project-link" target="_blank">
                                 <i class="fab fa-github"></i> View on GitHub
                             </a>
                         </div>
                     </div>
                 </div>
+
+                <!-- Project 10 -->
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1683727186226-910f31a9da45?auto=format&fit=crop&w=500&q=80" alt="Diabetes Detection Web App" class="project-img">
+                    <div class="project-content">
+                        <span class="project-highlight">Streamlit + FastAPI</span>
+                        <h3>Diabetes Detection Web App</h3>
+                        <p>An end-to-end web app that predicts diabetes risk from health metrics, with a Streamlit frontend and a FastAPI backend.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/ZaryabAhmad01/Diabetes-Detection-Web-App---Streamlit-FastAPI" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-projects">
+                <p>These are my featured builds — I've shipped 30+ projects in total across ML, deep learning, and NLP.</p>
+                <a href="https://github.com/ZaryabAhmad01?tab=repositories" class="btn btn-outline" target="_blank">
+                    <i class="fab fa-github"></i> View All Projects
+                </a>
             </div>
         </div>
     </section>
@@ -1074,7 +1163,7 @@
                         </div>
                         <div class="contact-text">
                             <h4>Phone</h4>
-                            <p>+92 3087524429</p>
+                            <p>+92 309 8479656</p>
                         </div>
                     </div>
                     
@@ -1120,7 +1209,7 @@
                     <a href="#projects" class="footer-link">Projects</a>
                     <a href="#contact" class="footer-link">Contact</a>
                 </div>
-                <p class="copyright">&copy; 2023 Zaryab Ahmad. All Rights Reserved.</p>
+                <p class="copyright">&copy; 2026 Zaryab Ahmad. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
@@ -1129,11 +1218,13 @@
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const targetId = this.getAttribute('href');
+                if (targetId.length > 1) {
+                    e.preventDefault();
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
             });
         });
         
